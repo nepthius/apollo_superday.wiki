@@ -1,0 +1,65 @@
+# Setup and Installation
+
+## Downloads
+- Python 3.8+
+- Docker 
+- AWS CLI
+- PostgreSQL client (psql is a good one!)
+
+## Recommended
+- Postman (helps for API testing)
+- PgAdmin4 (GUI for PostgreSQL)
+
+----
+
+## Installation Steps
+1. Clone the repository:
+    ```
+    git clone https://github.com/nepthius/apollo_superday.git
+    cd apollo_superday
+    ```
+2. Save the necessary vars in a .env file:
+    ```
+    AWS_ACCESS_KEY_ID={val}
+    AWS_SECRET_ACCESS_KEY={val}
+    AWS_DEFAULT_REGION={val}
+    POSTGRES_USER={val}
+    POSTGRES_PW={val}
+    POSTGRES_HOST={val}
+    POSTGRES_DB={val}
+    ```
+   NOTE: You can set just the 4 PostgreSQL vars if you want db access only
+
+3. Set the vars as env variables in the terminal:
+   ```
+    set AWS_ACCESS_KEY_ID={val}
+    AWS_SECRET_ACCESS_KEY={val}
+    AWS_DEFAULT_REGION={val}
+    POSTGRES_USER={val}
+    POSTGRES_PW={val}
+    POSTGRES_HOST={val}
+    POSTGRES_DB={val}
+   ```
+
+4. Start the app:
+   ```
+   docker-compose up --build
+   ```
+
+5. Access the app:
+   http://localhost:5000/
+
+6. Deploying Changes to ECR:
+
+   Commit the code you have written
+   ```
+   git add .
+   git commit -m "adding an sql injection vulnerability" [please don't actually do this]
+   git push
+   ```
+   Once pushed, go to the apollo_superday repo. Then, click actions and select "Deploy to Amazon ECS."
+   Manually trigger the workflow - your code is now being deployed on AWS :)
+
+
+
+
