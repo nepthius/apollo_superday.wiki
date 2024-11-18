@@ -44,20 +44,16 @@
    ```
    pip install -r requirements.txt
    ```
-5. Apply Migrations
-   ```
-   flask db upgrade
-   ```
 
-6. Start the app:
+5. Start the app:
    ```
    docker-compose up --build
    ```
 
-7. Access the app:
+6. Access the app:
    http://localhost:5000/
 
-8. Deploying Changes to ECR:
+7. Deploying Changes to ECR:
 
    Commit the code you have written
    ```
