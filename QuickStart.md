@@ -4,7 +4,7 @@
 - Python 3.8+
 - [Docker](https://docs.docker.com/desktop/setup/install/mac-install/)
 - AWS CLI (can use homebrew to download)
-- PostgreSQL client (psql is a good one! You can also use homebrew to download here)
+- PostgreSQL client (can use homebrew to download [brew install postgresql])
 
 ## Recommended
 - Postman (helps for API testing)
