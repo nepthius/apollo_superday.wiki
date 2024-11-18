@@ -40,16 +40,24 @@
     POSTGRES_HOST={val}
     POSTGRES_DB={val}
    ```
+4. Install the necessary packages
+   ```
+   pip install -r requirements.txt
+   ```
+5. Apply Migrations
+   ```
+   flask db upgrade
+   ```
 
-4. Start the app:
+6. Start the app:
    ```
    docker-compose up --build
    ```
 
-5. Access the app:
+7. Access the app:
    http://localhost:5000/
 
-6. Deploying Changes to ECR:
+8. Deploying Changes to ECR:
 
    Commit the code you have written
    ```
