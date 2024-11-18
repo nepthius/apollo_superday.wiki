@@ -3,7 +3,7 @@
 ## Downloads
 - Python 3.8+
 - [Docker](https://docs.docker.com/desktop/setup/install/mac-install/)
-- AWS CLI (can use homebrew to download)
+- AWS CLI (if manually deploying)
 - PostgreSQL client (can use homebrew to download [brew install postgresql])
 
 ## Recommended
