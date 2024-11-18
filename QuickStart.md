@@ -28,7 +28,7 @@
     POSTGRES_HOST={val}
     POSTGRES_DB={val}
     ```
-   NOTE: You can set just the 4 PostgreSQL vars if you want db access only
+   NOTE: You can set just the 4 PostgreSQL vars if you want db access only and won't be manually pushing docker images to AWS
 
 3. Set the vars as env variables in the terminal:
    ```
