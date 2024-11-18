@@ -3,6 +3,7 @@
 * [Home](https://github.com/nepthius/apollo_superday/wiki)
 
 **Setup and Installation (MacOS)**
+* [Quickstart](https://github.com/nepthius/apollo_superday/wiki/QuickStart)
 
 **FAQS (that I could think of)**
 * [Docker](https://github.com/nepthius/apollo_superday/wiki/Docker)
