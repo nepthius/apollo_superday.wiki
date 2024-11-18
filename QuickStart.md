@@ -57,7 +57,7 @@
    git commit -m "adding an sql injection vulnerability" [please don't actually do this]
    git push
    ```
-   Once pushed, go to the apollo_superday repo. Then, click actions and select "Deploy to Amazon ECS."
+   Once pushed, go to the apollo_superday repo. Then, click actions and select: "Deploy to Amazon ECS."
    Manually trigger the workflow - your code is now being deployed on AWS :)
 
 
