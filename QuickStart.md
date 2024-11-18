@@ -40,20 +40,16 @@
     POSTGRES_HOST={val}
     POSTGRES_DB={val}
    ```
-4. Install the necessary packages
-   ```
-   pip install -r requirements.txt
-   ```
 
-5. Start the app:
+4. Start the app:
    ```
    docker-compose up --build
    ```
 
-6. Access the app:
+5. Access the app:
    http://localhost:5000/
 
-7. Deploying Changes to ECR:
+6. Deploying Changes to ECR:
 
    Commit the code you have written
    ```
