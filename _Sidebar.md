@@ -10,3 +10,4 @@
 * [Task-Definition](https://github.com/nepthius/apollo_superday/wiki/Task-Definition)
 * [PostgreSQL without GUI](https://github.com/nepthius/apollo_superday/wiki/How-to-interact-with-PostgreSQL)
 * [Manually Pushing to ECR](https://github.com/nepthius/apollo_superday/wiki/Manually-Pushing-to-ECR)
+* [PyTest](https://github.com/nepthius/apollo_superday/wiki/PyTest)
