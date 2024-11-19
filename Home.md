@@ -2,7 +2,7 @@
 
 ## Overview
 
-A web service providing CRUDE-style API access through Flask to access data stored using PostgreSQL. 
+A web service providing CRUDE-style API access through Flask to access data stored using PostgreSQL that is runs in AWS.
 
 ### Flask
 
